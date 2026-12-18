@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hushtype</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="progress"></div>
+  <header>
+    <!-- top-left: corer goes home -->
+    <h1><button id="home" title="home">&gt; hushtype_</button></h1>
+    <!-- top-right corner: todo: profile later, right now only the icon -->
+    <button id="profile" title="profile"><svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4.5" />
+        <path d="M3.5 21c.7-4.6 4.2-7 8.5-7s7.8 2.4 8.5 7z" />
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <!-- the modes goes here -->
+    <div id="bar">
+      <div id="modes">
+        <button data-time="15">15s</button>
+        <button data-time="30">30s</button>
+        <button data-time="60">60s</button>
+      </div>
+    </div>
+
+    <!-- typing body goes here -->
+    <section id="zone">
+      <div id="view">
+        <div id="words">
+          <div id="caret"></div>
+        </div>
+      </div>
+      <div id="overlay">click here or press any key to focus</div>
+    </section>
+
+    <!-- after test bs -->
+    <section id="results" hidden>
+      <div class="stats">
+        <p>wpm<strong id="wpm"></strong></p>
+        <p>accuracy<strong id="acc"></strong></p>
+        <p>best wpm<strong id="best"></strong></p>
+      </div>
+      <p id="missed"></p>
+      <p>your last tests</p>
+      <div id="history"></div>
+    </section>
+    <div id="keyboard"></div>
+  </main>
+
+  <!-- theme and fonts and tab bs -->
+  <footer>
+    <nav><button id="theme-btn"></button><button id="font-btn"></button></nav>
+    <p><kbd>tab</kbd> restart test</p>
+  </footer>
+  <!-- pop up list thing -->
+  <div id="popup" hidden>
+    <div class="box">
+      <input id="search" autocomplete="off" spellcheck="false">
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <!-- all the themes are in theme.js -->
+  <script src="themes.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
